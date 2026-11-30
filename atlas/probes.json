@@ -23,7 +23,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-29T09:38:45Z"
+            "since": "2026-11-30T12:20:09Z"
         },
         "type": "Probe",
         "ipv4_ptr": "",
@@ -53,7 +53,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-24T16:13:13Z"
+            "since": "2026-11-30T12:14:31Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1",
@@ -141,7 +141,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-24T18:06:48Z"
+            "since": "2026-11-30T12:14:05Z"
         },
         "type": "Probe",
         "ipv4_ptr": "lndngbr1",
@@ -171,7 +171,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-19T14:43:25Z"
+            "since": "2026-11-30T12:10:01Z"
         },
         "type": "Probe",
         "ipv6_ptr": ""
@@ -200,7 +200,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-28T04:16:12Z"
+            "since": "2026-11-30T12:08:36Z"
         },
         "type": "Probe",
         "ipv4_ptr": "sttlwax1"
@@ -229,7 +229,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-27T12:10:20Z"
+            "since": "2026-11-30T12:12:04Z"
         },
         "type": "Probe",
         "ipv4_ptr": ""
@@ -316,11 +316,40 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-10-31T07:51:00Z"
+            "since": "2026-11-30T12:10:37Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mlnnita1",
         "ipv6_ptr": "mlnnita1"
+    },
+    {
+        "address_v4": "69.181.192.37",
+        "address_v6": "2605:59c1:2fdd:1400:a2f3:c1ff:fec4:3bcd",
+        "asn_v4": 7922,
+        "asn_v6": 14593,
+        "country_code": "US",
+        "description": "",
+        "firmware_version": 5080,
+        "first_connected": 1383756172,
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                -122.4205,
+                37.7705
+            ]
+        },
+        "id": 13056,
+        "is_anchor": false,
+        "is_public": true,
+        "prefix_v4": "69.180.0.0/15",
+        "prefix_v6": "2605:59c1:2c00::/38",
+        "status": {
+            "id": 1,
+            "name": "Connected",
+            "since": "2026-11-30T12:10:22Z"
+        },
+        "type": "Probe",
+        "ipv6_ptr": "snjecax1"
     },
     {
         "address_v4": "129.224.202.105",
@@ -373,9 +402,9 @@
         "prefix_v4": "143.105.246.0/23",
         "prefix_v6": "2605:59c8:4a00::/40",
         "status": {
-            "id": 1,
-            "name": "Connected",
-            "since": "2026-10-28T11:10:12Z"
+            "id": 2,
+            "name": "Disconnected",
+            "since": "2026-11-30T12:12:25Z"
         },
         "type": "Probe",
         "ipv4_ptr": "knsymox1",
@@ -434,7 +463,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-30T02:18:34Z"
+            "since": "2026-11-30T12:09:25Z"
         },
         "type": "Probe",
         "ipv4_ptr": "sntochl1",
@@ -464,7 +493,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-28T15:58:11Z"
+            "since": "2026-11-30T12:09:31Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mdrdesp1",
@@ -492,9 +521,9 @@
         "prefix_v4": "145.224.64.0/21",
         "prefix_v6": null,
         "status": {
-            "id": 1,
-            "name": "Connected",
-            "since": "2026-11-26T03:17:24Z"
+            "id": 2,
+            "name": "Disconnected",
+            "since": "2026-11-30T12:10:35Z"
         },
         "type": "Probe",
         "ipv4_ptr": "lndngbr1"
@@ -552,7 +581,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-30T02:09:12Z"
+            "since": "2026-11-30T12:11:40Z"
         },
         "type": "Probe",
         "ipv4_ptr": "lgosnga1"
@@ -581,7 +610,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-24T16:04:06Z"
+            "since": "2026-11-30T12:08:09Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mntlcan1",
@@ -669,9 +698,9 @@
         "prefix_v4": "145.224.72.0/21",
         "prefix_v6": "2a0d:3341:b100::/40",
         "status": {
-            "id": 1,
-            "name": "Connected",
-            "since": "2026-11-11T13:45:21Z"
+            "id": 2,
+            "name": "Disconnected",
+            "since": "2026-11-30T12:10:25Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1",
@@ -737,7 +766,7 @@
         "ipv6_ptr": "mnlaphl1"
     },
     {
-        "address_v4": "74.244.129.54",
+        "address_v4": "74.244.129.12",
         "address_v6": null,
         "asn_v4": 14593,
         "asn_v6": null,
@@ -760,13 +789,13 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-30T06:24:53Z"
+            "since": "2026-11-30T12:25:08Z"
         },
         "type": "Probe",
         "ipv4_ptr": "jhngzaf1"
     },
     {
-        "address_v4": "9.246.111.93",
+        "address_v4": "145.224.90.69",
         "address_v6": "2a0d:3344:31e:f000:ea94:f6ff:fee3:66f4",
         "asn_v4": 14593,
         "asn_v6": 14593,
@@ -784,12 +813,12 @@
         "id": 21864,
         "is_anchor": false,
         "is_public": true,
-        "prefix_v4": "9.246.110.0/23",
+        "prefix_v4": "145.224.88.0/22",
         "prefix_v6": "2a0d:3344:300::/40",
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-24T16:06:44Z"
+            "since": "2026-11-30T12:09:33Z"
         },
         "type": "Probe",
         "ipv4_ptr": "lndngbr1",
@@ -819,7 +848,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-27T13:17:24Z"
+            "since": "2026-11-30T12:10:16Z"
         },
         "type": "Probe",
         "ipv4_ptr": "acklnzl1",
@@ -907,7 +936,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-24T16:04:22Z"
+            "since": "2026-11-30T12:09:35Z"
         },
         "type": "Probe",
         "ipv4_ptr": "atlagax1",
@@ -966,7 +995,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-28T21:35:32Z"
+            "since": "2026-11-30T12:06:54Z"
         },
         "type": "Probe",
         "ipv4_ptr": "chcoilx1"
@@ -995,7 +1024,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-30T06:25:43Z"
+            "since": "2026-11-30T12:15:41Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mntlcan1"
@@ -1059,6 +1088,35 @@
         "ipv4_ptr": ""
     },
     {
+        "address_v4": "150.228.93.166",
+        "address_v6": null,
+        "asn_v4": 14593,
+        "asn_v6": null,
+        "country_code": "IT",
+        "description": "Home Network",
+        "firmware_version": 5080,
+        "first_connected": 1465335448,
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                8.8785,
+                45.4575
+            ]
+        },
+        "id": 28430,
+        "is_anchor": false,
+        "is_public": true,
+        "prefix_v4": "150.228.92.0/23",
+        "prefix_v6": null,
+        "status": {
+            "id": 1,
+            "name": "Connected",
+            "since": "2026-11-30T12:06:45Z"
+        },
+        "type": "Probe",
+        "ipv4_ptr": "mlnnita1"
+    },
+    {
         "address_v4": "145.224.75.5",
         "address_v6": null,
         "asn_v4": 14593,
@@ -1082,7 +1140,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-29T02:00:51Z"
+            "since": "2026-11-30T12:10:11Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1"
@@ -1111,7 +1169,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-29T13:49:25Z"
+            "since": "2026-11-30T12:10:25Z"
         },
         "type": "Probe",
         "ipv4_ptr": "sfiabgr1"
@@ -1140,7 +1198,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-29T10:43:55Z"
+            "since": "2026-11-30T12:10:42Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1",
@@ -1168,9 +1226,9 @@
         "prefix_v4": "9.246.62.0/23",
         "prefix_v6": null,
         "status": {
-            "id": 1,
-            "name": "Connected",
-            "since": "2026-11-28T22:20:51Z"
+            "id": 2,
+            "name": "Disconnected",
+            "since": "2026-11-30T12:10:25Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1"
@@ -1257,7 +1315,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-27T16:28:56Z"
+            "since": "2026-11-30T12:10:35Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1"
@@ -1371,9 +1429,9 @@
         "prefix_v4": "98.97.52.0/23",
         "prefix_v6": null,
         "status": {
-            "id": 1,
-            "name": "Connected",
-            "since": "2026-11-29T07:27:25Z"
+            "id": 2,
+            "name": "Disconnected",
+            "since": "2026-11-30T12:10:01Z"
         },
         "type": "Probe",
         "ipv4_ptr": ""
@@ -1402,7 +1460,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-20T05:29:48Z"
+            "since": "2026-11-30T12:08:18Z"
         },
         "type": "Probe",
         "ipv4_ptr": "",
@@ -1432,7 +1490,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-24T16:02:23Z"
+            "since": "2026-11-30T12:11:16Z"
         },
         "type": "Probe",
         "ipv4_ptr": "gtmygtm1",
@@ -1491,7 +1549,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-25T02:45:03Z"
+            "since": "2026-11-30T12:08:47Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mlnnita1"
@@ -1606,9 +1664,9 @@
         "prefix_v4": "135.129.112.0/23",
         "prefix_v6": null,
         "status": {
-            "id": 1,
-            "name": "Connected",
-            "since": "2026-11-21T12:26:43Z"
+            "id": 2,
+            "name": "Disconnected",
+            "since": "2026-11-30T12:10:25Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mntlcan1"
@@ -1637,7 +1695,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-20T22:52:00Z"
+            "since": "2026-11-30T12:09:46Z"
         },
         "type": "Probe",
         "ipv6_ptr": "dllstxx1"
@@ -1666,7 +1724,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-27T18:07:40Z"
+            "since": "2026-11-30T12:10:35Z"
         },
         "type": "Probe",
         "ipv4_ptr": "dnvrcox1",
@@ -1696,7 +1754,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-22T02:32:26Z"
+            "since": "2026-11-30T12:07:00Z"
         },
         "type": "Probe",
         "ipv4_ptr": ""
@@ -1725,7 +1783,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-30T02:32:44Z"
+            "since": "2026-11-30T12:12:02Z"
         },
         "type": "Probe",
         "ipv4_ptr": "lndngbr1"
@@ -1754,7 +1812,7 @@
         "status": {
             "id": 2,
             "name": "Disconnected",
-            "since": "2026-11-30T06:04:53Z"
+            "since": "2026-11-30T12:19:14Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1",
@@ -1784,7 +1842,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-25T10:10:10Z"
+            "since": "2026-11-30T12:07:45Z"
         },
         "type": "Probe",
         "ipv4_ptr": ""
@@ -1813,7 +1871,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-26T01:17:55Z"
+            "since": "2026-11-30T12:08:19Z"
         },
         "type": "Probe",
         "ipv4_ptr": "wrswpol1"
@@ -1928,9 +1986,9 @@
         "prefix_v4": "148.222.199.0/24",
         "prefix_v6": null,
         "status": {
-            "id": 1,
-            "name": "Connected",
-            "since": "2026-11-29T05:25:31Z"
+            "id": 2,
+            "name": "Disconnected",
+            "since": "2026-11-30T12:12:14Z"
         },
         "type": "Probe",
         "ipv4_ptr": "bgtacol1"
@@ -1988,7 +2046,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-28T19:04:04Z"
+            "since": "2026-11-30T12:10:54Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mlbeaus1",
@@ -2047,7 +2105,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-29T03:25:09Z"
+            "since": "2026-11-30T12:08:30Z"
         },
         "type": "Probe",
         "ipv4_ptr": "lndngbr1"
@@ -2076,7 +2134,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-29T11:24:03Z"
+            "since": "2026-11-30T12:10:44Z"
         },
         "type": "Probe",
         "ipv4_ptr": "clgycan1"
@@ -2134,40 +2192,11 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-11T15:11:17Z"
+            "since": "2026-11-30T12:07:52Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mdrdesp1",
         "ipv6_ptr": "mdrdesp1"
-    },
-    {
-        "address_v4": "98.97.1.43",
-        "address_v6": "fd9a:8993:fbce:464e:da58:d7ff:fe03:39c",
-        "asn_v4": 14593,
-        "asn_v6": null,
-        "country_code": "US",
-        "description": "",
-        "firmware_version": 5080,
-        "first_connected": 1670475499,
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                -104.9415,
-                40.1095
-            ]
-        },
-        "id": 60234,
-        "is_anchor": false,
-        "is_public": true,
-        "prefix_v4": "98.97.0.0/23",
-        "prefix_v6": null,
-        "status": {
-            "id": 1,
-            "name": "Connected",
-            "since": "2026-11-30T03:47:56Z"
-        },
-        "type": "Probe",
-        "ipv4_ptr": "dnvrcox1"
     },
     {
         "address_v4": "150.228.25.145",
@@ -2193,7 +2222,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-26T01:41:01Z"
+            "since": "2026-11-30T12:10:03Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mlnnita1"
@@ -2222,7 +2251,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-21T09:39:02Z"
+            "since": "2026-11-30T12:12:18Z"
         },
         "type": "Probe",
         "ipv4_ptr": "dnvrcox1",
@@ -2250,9 +2279,9 @@
         "prefix_v4": "145.224.72.0/21",
         "prefix_v6": "2a0d:3344:1500::/40",
         "status": {
-            "id": 1,
-            "name": "Connected",
-            "since": "2026-10-06T12:48:11Z"
+            "id": 2,
+            "name": "Disconnected",
+            "since": "2026-11-30T12:10:25Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1",
@@ -2309,15 +2338,15 @@
         "prefix_v4": "143.105.202.0/23",
         "prefix_v6": null,
         "status": {
-            "id": 1,
-            "name": "Connected",
-            "since": "2026-11-26T07:34:58Z"
+            "id": 2,
+            "name": "Disconnected",
+            "since": "2026-11-30T12:10:25Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mntlcan1"
     },
     {
-        "address_v4": "9.246.61.170",
+        "address_v4": "150.228.61.139",
         "address_v6": "2a0d:3344:6ca5:e100:da58:d7ff:fe03:3c",
         "asn_v4": 14593,
         "asn_v6": 14593,
@@ -2335,12 +2364,12 @@
         "id": 60549,
         "is_anchor": false,
         "is_public": true,
-        "prefix_v4": "9.246.61.0/24",
+        "prefix_v4": "150.228.61.0/24",
         "prefix_v6": "2a0d:3344:6c80::/41",
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-29T16:50:32Z"
+            "since": "2026-11-30T12:10:47Z"
         },
         "type": "Probe",
         "ipv4_ptr": "sfiabgr1",
@@ -2370,7 +2399,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-10-06T12:46:49Z"
+            "since": "2026-11-30T12:10:37Z"
         },
         "type": "Probe",
         "ipv4_ptr": "jhngzaf1",
@@ -2400,7 +2429,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-29T18:58:30Z"
+            "since": "2026-11-30T12:11:17Z"
         },
         "type": "Probe",
         "ipv4_ptr": "lgosnga1"
@@ -2429,7 +2458,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-30T02:05:02Z"
+            "since": "2026-11-30T12:08:13Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mlbeaus1"
@@ -2458,7 +2487,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-28T22:27:01Z"
+            "since": "2026-11-30T12:15:04Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1"
@@ -2487,7 +2516,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-20T22:48:56Z"
+            "since": "2026-11-30T12:09:21Z"
         },
         "type": "Probe",
         "ipv4_ptr": "ashnvax2",
@@ -2515,9 +2544,9 @@
         "prefix_v4": "74.244.72.0/23",
         "prefix_v6": "2605:59c8:3f00::/40",
         "status": {
-            "id": 1,
-            "name": "Connected",
-            "since": "2026-11-21T08:23:34Z"
+            "id": 2,
+            "name": "Disconnected",
+            "since": "2026-11-30T12:09:37Z"
         },
         "type": "Probe",
         "ipv4_ptr": "sttlwax1",
@@ -2603,9 +2632,9 @@
         "prefix_v4": "145.224.64.0/21",
         "prefix_v6": "2a0d:3344:100::/40",
         "status": {
-            "id": 1,
-            "name": "Connected",
-            "since": "2026-10-20T02:48:03Z"
+            "id": 2,
+            "name": "Disconnected",
+            "since": "2026-11-30T12:09:40Z"
         },
         "type": "Probe",
         "ipv4_ptr": "lndngbr1",
@@ -2635,7 +2664,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-25T08:29:24Z"
+            "since": "2026-11-30T12:09:07Z"
         },
         "type": "Probe",
         "ipv4_ptr": "trnocan1"
@@ -2723,7 +2752,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-29T00:39:51Z"
+            "since": "2026-11-30T12:14:36Z"
         },
         "type": "Probe",
         "ipv4_ptr": "nwyynyx1",
@@ -2753,7 +2782,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-30T05:20:13Z"
+            "since": "2026-11-30T12:07:26Z"
         },
         "type": "Probe",
         "ipv4_ptr": "sfiabgr1",
@@ -2783,7 +2812,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-29T16:15:21Z"
+            "since": "2026-11-30T12:11:08Z"
         },
         "type": "Probe",
         "ipv4_ptr": "snjecax1"
@@ -2812,7 +2841,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-28T10:15:32Z"
+            "since": "2026-11-30T12:07:05Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mntlcan1",
@@ -2842,7 +2871,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-29T09:10:08Z"
+            "since": "2026-11-30T12:10:06Z"
         },
         "type": "Probe",
         "ipv4_ptr": "knsymox1"
@@ -2871,7 +2900,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-26T08:07:13Z"
+            "since": "2026-11-30T11:56:46Z"
         },
         "type": "Probe",
         "ipv4_ptr": "nwyynyx1"
@@ -2928,9 +2957,9 @@
         "prefix_v4": "153.67.36.0/23",
         "prefix_v6": "2803:9810:5f00::/40",
         "status": {
-            "id": 1,
-            "name": "Connected",
-            "since": "2026-11-29T14:05:09Z"
+            "id": 2,
+            "name": "Disconnected",
+            "since": "2026-11-30T12:10:39Z"
         },
         "type": "Probe",
         "ipv4_ptr": "gtmygtm1",
@@ -2960,7 +2989,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-29T23:46:55Z"
+            "since": "2026-11-30T12:18:39Z"
         },
         "type": "Probe",
         "ipv4_ptr": "chcoilx1",
@@ -3078,7 +3107,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-20T22:49:35Z"
+            "since": "2026-11-30T12:08:46Z"
         },
         "type": "Probe",
         "ipv4_ptr": "sttlwax1",
@@ -3167,7 +3196,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-20T22:48:58Z"
+            "since": "2026-11-30T12:08:28Z"
         },
         "type": "Probe",
         "ipv4_ptr": "chcoilx1",
@@ -3227,7 +3256,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-25T07:48:22Z"
+            "since": "2026-11-30T12:09:41Z"
         },
         "type": "Probe",
         "ipv4_ptr": "sttlwax1"
@@ -3256,7 +3285,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-29T00:03:20Z"
+            "since": "2026-11-30T12:11:12Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1"
@@ -3344,7 +3373,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-29T10:07:28Z"
+            "since": "2026-11-30T12:13:34Z"
         },
         "type": "Probe",
         "ipv4_ptr": "dnvrcox1"
@@ -3403,7 +3432,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-24T16:02:39Z"
+            "since": "2026-11-30T12:08:41Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mdrdesp1"
@@ -3432,7 +3461,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-29T10:54:15Z"
+            "since": "2026-11-30T12:09:50Z"
         },
         "type": "Probe",
         "ipv4_ptr": "sttlwax1",
@@ -3462,7 +3491,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-24T16:04:39Z"
+            "since": "2026-11-30T12:09:32Z"
         },
         "type": "Probe",
         "ipv4_ptr": "chcoilx1",
@@ -3521,7 +3550,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-21T11:54:21Z"
+            "since": "2026-11-30T12:08:38Z"
         },
         "type": "Probe",
         "ipv4_ptr": "sttlwax1",
@@ -3529,7 +3558,7 @@
     },
     {
         "address_v4": "153.67.95.25",
-        "address_v6": "fde0:22a2:2ce0:488c:da58:d7ff:fe03:e2f",
+        "address_v6": null,
         "asn_v4": 14593,
         "asn_v6": null,
         "country_code": "RE",
@@ -3551,7 +3580,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-24T16:04:28Z"
+            "since": "2026-11-30T12:09:38Z"
         },
         "type": "Probe",
         "ipv4_ptr": "jhngzaf1"
@@ -3617,7 +3646,7 @@
         "ipv6_ptr": "almykaz1"
     },
     {
-        "address_v4": "153.67.57.32",
+        "address_v4": "153.67.57.195",
         "address_v6": null,
         "asn_v4": 14593,
         "asn_v6": null,
@@ -3638,9 +3667,9 @@
         "prefix_v4": "153.67.57.0/24",
         "prefix_v6": null,
         "status": {
-            "id": 2,
-            "name": "Disconnected",
-            "since": "2026-11-29T20:26:15Z"
+            "id": 1,
+            "name": "Connected",
+            "since": "2026-11-30T12:10:56Z"
         },
         "type": "Probe",
         "ipv4_ptr": "nrbiken1"
@@ -3669,7 +3698,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-22T09:10:28Z"
+            "since": "2026-11-30T12:10:55Z"
         },
         "type": "Probe",
         "ipv4_ptr": "sttlwax1",
@@ -3729,40 +3758,11 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-26T02:12:25Z"
+            "since": "2026-11-30T12:12:19Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1",
         "ipv6_ptr": "frntdeu1"
-    },
-    {
-        "address_v4": "129.222.240.145",
-        "address_v6": null,
-        "asn_v4": 14593,
-        "asn_v6": null,
-        "country_code": "US",
-        "description": "",
-        "firmware_version": 5080,
-        "first_connected": 1713745519,
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                -77.2785,
-                43.2185
-            ]
-        },
-        "id": 65283,
-        "is_anchor": false,
-        "is_public": true,
-        "prefix_v4": "129.222.240.0/23",
-        "prefix_v6": null,
-        "status": {
-            "id": 1,
-            "name": "Connected",
-            "since": "2026-11-28T15:04:31Z"
-        },
-        "type": "Probe",
-        "ipv4_ptr": "nwyynyx1"
     },
     {
         "address_v4": "98.97.33.73",
@@ -3817,7 +3817,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-24T20:16:50Z"
+            "since": "2026-11-30T12:12:06Z"
         },
         "type": "Probe",
         "ipv4_ptr": ""
@@ -3875,7 +3875,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-30T02:00:21Z"
+            "since": "2026-11-30T12:05:14Z"
         },
         "type": "Probe",
         "ipv4_ptr": "sfiabgr1"
@@ -3904,7 +3904,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-27T16:28:52Z"
+            "since": "2026-11-30T12:11:02Z"
         },
         "type": "Probe",
         "ipv4_ptr": "nwyynyx1",
@@ -3963,7 +3963,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-29T01:50:31Z"
+            "since": "2026-11-30T12:14:41Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1"
@@ -3992,7 +3992,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-29T03:19:05Z"
+            "since": "2026-11-30T12:15:12Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1"
@@ -4137,7 +4137,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-26T01:53:26Z"
+            "since": "2026-11-30T12:13:29Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1"
@@ -4166,7 +4166,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-28T00:32:23Z"
+            "since": "2026-11-30T12:15:58Z"
         },
         "type": "Probe",
         "ipv4_ptr": "nwyynyx1",
@@ -4255,7 +4255,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-29T14:39:00Z"
+            "since": "2026-11-30T12:14:11Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1"
@@ -4403,7 +4403,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-24T16:20:22Z"
+            "since": "2026-11-30T12:18:43Z"
         },
         "type": "Probe",
         "ipv4_ptr": "nwyynyx1",
@@ -4433,7 +4433,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-24T16:20:47Z"
+            "since": "2026-11-30T11:57:04Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1"
@@ -4607,7 +4607,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-29T14:51:54Z"
+            "since": "2026-11-30T12:14:31Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mlnnita1",
@@ -4637,7 +4637,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-30T02:07:31Z"
+            "since": "2026-11-30T12:10:51Z"
         },
         "type": "Probe",
         "ipv6_ptr": "frntdeu1"
@@ -4870,7 +4870,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-29T17:19:20Z"
+            "since": "2026-11-30T12:11:10Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mlnnita1"
@@ -4958,7 +4958,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-25T04:27:24Z"
+            "since": "2026-11-30T12:10:11Z"
         },
         "type": "Probe",
         "ipv4_ptr": "sttlwax1",
@@ -5163,7 +5163,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-30T02:06:23Z"
+            "since": "2026-11-30T12:12:00Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1",
@@ -5318,7 +5318,7 @@
     },
     {
         "address_v4": "217.65.136.215",
-        "address_v6": "2a0d:3344:2000:9671:ac4f:3b84:a991:909b",
+        "address_v6": "2a0d:3344:2000:9671:56ea:635a:cd9a:598",
         "asn_v4": 14593,
         "asn_v6": 14593,
         "country_code": "ES",
@@ -5338,9 +5338,9 @@
         "prefix_v4": "217.65.136.0/23",
         "prefix_v6": "2a0d:3344:2000::/40",
         "status": {
-            "id": 1,
-            "name": "Connected",
-            "since": "2026-11-29T06:15:43Z"
+            "id": 2,
+            "name": "Disconnected",
+            "since": "2026-11-30T11:11:10Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mdrdesp1",
@@ -5365,12 +5365,12 @@
         "id": 1007645,
         "is_anchor": false,
         "is_public": true,
-        "prefix_v4": "148.227.114.0/23",
+        "prefix_v4": "148.227.115.0/24",
         "prefix_v6": null,
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-29T08:01:46Z"
+            "since": "2026-11-30T12:10:36Z"
         },
         "type": "Probe",
         "ipv4_ptr": "sntochl1"
@@ -5399,13 +5399,13 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-29T08:02:14Z"
+            "since": "2026-11-30T12:13:21Z"
         },
         "type": "Probe",
         "ipv4_ptr": "nwyynyx1"
     },
     {
-        "address_v4": "169.155.254.170",
+        "address_v4": "169.155.255.89",
         "address_v6": "2a0d:3344:a9:bc10:be24:11ff:fee5:cfe7",
         "asn_v4": 14593,
         "asn_v6": 14593,
@@ -5428,7 +5428,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-30T05:43:55Z"
+            "since": "2026-11-30T12:10:35Z"
         },
         "type": "Probe",
         "ipv4_ptr": "lndngbr1",
@@ -5487,7 +5487,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-27T03:19:14Z"
+            "since": "2026-11-30T11:56:40Z"
         },
         "type": "Probe",
         "ipv4_ptr": "sydyaus1",
@@ -5517,7 +5517,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-27T03:13:11Z"
+            "since": "2026-11-30T12:17:45Z"
         },
         "type": "Probe",
         "ipv4_ptr": "sydyaus1",
@@ -5547,7 +5547,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-29T09:24:17Z"
+            "since": "2026-11-30T12:17:04Z"
         },
         "type": "Probe",
         "ipv4_ptr": "chcoilx1"
@@ -5576,7 +5576,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-24T16:01:05Z"
+            "since": "2026-11-30T12:10:07Z"
         },
         "type": "Probe",
         "ipv4_ptr": "dnvrcox1",
@@ -5812,7 +5812,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-19T02:00:23Z"
+            "since": "2026-11-30T12:12:37Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1",
@@ -5842,7 +5842,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-29T03:06:20Z"
+            "since": "2026-11-30T12:13:21Z"
         },
         "type": "Probe",
         "ipv4_ptr": "lndngbr1"
@@ -5871,7 +5871,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-24T18:18:53Z"
+            "since": "2026-11-30T12:12:40Z"
         },
         "type": "Probe",
         "ipv4_ptr": "tkyojpn1",
@@ -5901,7 +5901,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-29T02:18:19Z"
+            "since": "2026-11-30T12:07:07Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mlnnita1"
@@ -5930,7 +5930,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-29T00:55:05Z"
+            "since": "2026-11-30T12:11:01Z"
         },
         "type": "Probe",
         "ipv4_ptr": "wrswpol1"
@@ -5989,7 +5989,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-29T07:07:18Z"
+            "since": "2026-11-30T12:17:02Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mlnnita1"
@@ -6018,7 +6018,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-29T02:35:17Z"
+            "since": "2026-11-30T12:13:37Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mdrdesp1"
@@ -6137,7 +6137,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-29T02:32:46Z"
+            "since": "2026-11-30T12:10:57Z"
         },
         "type": "Probe",
         "ipv4_ptr": "wrswpol1",
@@ -6197,7 +6197,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-29T03:12:41Z"
+            "since": "2026-11-30T12:13:56Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1"
@@ -6226,7 +6226,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-29T03:18:35Z"
+            "since": "2026-11-30T12:15:28Z"
         },
         "type": "Probe",
         "ipv4_ptr": "lndngbr1"
@@ -6255,7 +6255,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-23T19:40:39Z"
+            "since": "2026-11-30T12:11:20Z"
         },
         "type": "Probe",
         "ipv4_ptr": "tkyojpn1",
@@ -6285,7 +6285,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-24T16:22:06Z"
+            "since": "2026-11-30T12:12:31Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1",
@@ -6315,7 +6315,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-05T19:56:19Z"
+            "since": "2026-11-30T12:12:50Z"
         },
         "type": "Probe",
         "ipv4_ptr": "clgycan1",
@@ -6375,7 +6375,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-28T22:19:13Z"
+            "since": "2026-11-30T12:18:27Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1"
@@ -6433,7 +6433,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-27T21:09:53Z"
+            "since": "2026-11-30T12:17:19Z"
         },
         "type": "Probe",
         "ipv4_ptr": "acklnzl1",
@@ -6463,7 +6463,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-29T04:39:56Z"
+            "since": "2026-11-30T12:07:41Z"
         },
         "type": "Probe",
         "ipv4_ptr": "nwyynyx1"
@@ -6492,13 +6492,13 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-29T09:27:29Z"
+            "since": "2026-11-30T12:16:23Z"
         },
         "type": "Probe",
         "ipv4_ptr": "sntochl1"
     },
     {
-        "address_v4": "179.238.43.170",
+        "address_v4": "148.227.69.35",
         "address_v6": null,
         "asn_v4": 14593,
         "asn_v6": null,
@@ -6516,12 +6516,12 @@
         "id": 1012950,
         "is_anchor": false,
         "is_public": true,
-        "prefix_v4": "179.238.42.0/23",
+        "prefix_v4": "148.227.68.0/23",
         "prefix_v6": null,
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-30T04:14:08Z"
+            "since": "2026-11-30T12:10:04Z"
         },
         "type": "Probe",
         "ipv4_ptr": "bnssarg1"
@@ -6550,7 +6550,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-20T05:34:18Z"
+            "since": "2026-11-30T11:55:48Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1",
@@ -6639,7 +6639,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-30T04:51:39Z"
+            "since": "2026-11-30T12:07:02Z"
         },
         "type": "Probe",
         "ipv4_ptr": "ashnvax2"
@@ -6668,7 +6668,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-11T12:48:37Z"
+            "since": "2026-11-30T12:13:20Z"
         },
         "type": "Probe",
         "ipv4_ptr": "lsancax1",
@@ -6788,7 +6788,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-26T02:20:46Z"
+            "since": "2026-11-30T12:07:22Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mlnnita1"
@@ -6817,7 +6817,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-25T08:38:55Z"
+            "since": "2026-11-30T11:56:29Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mntlcan1"
@@ -6846,7 +6846,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-25T19:05:07Z"
+            "since": "2026-11-30T11:57:33Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mmmiflx1"
@@ -6905,7 +6905,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-25T21:27:52Z"
+            "since": "2026-11-30T12:17:48Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1",
@@ -6935,7 +6935,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-26T10:46:24Z"
+            "since": "2026-11-30T12:21:56Z"
         },
         "type": "Probe",
         "ipv4_ptr": "lndngbr1"
@@ -6964,7 +6964,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-24T16:07:51Z"
+            "since": "2026-11-30T12:15:10Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mmmiflx1",
@@ -7023,7 +7023,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-26T02:50:39Z"
+            "since": "2026-11-30T12:13:08Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1"
@@ -7052,7 +7052,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-28T22:34:51Z"
+            "since": "2026-11-30T12:15:00Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1"
@@ -7081,7 +7081,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-29T07:58:52Z"
+            "since": "2026-11-30T12:14:10Z"
         },
         "type": "Probe",
         "ipv4_ptr": "ashnvax2"
@@ -7139,7 +7139,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-29T20:52:16Z"
+            "since": "2026-11-30T12:15:11Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mntlcan1",
@@ -7169,7 +7169,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-30T00:31:50Z"
+            "since": "2026-11-30T12:11:24Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mntlcan1"
@@ -7198,7 +7198,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-26T08:32:41Z"
+            "since": "2026-11-30T11:55:07Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mntlcan1"
@@ -7234,7 +7234,7 @@
     },
     {
         "address_v4": "129.222.242.248",
-        "address_v6": "2605:59c8:2100:b3e0:b902:1625:838a:aa3a",
+        "address_v6": "2605:59c8:2100:b3e0:95:3f5f:1560:113e",
         "asn_v4": 14593,
         "asn_v6": 14593,
         "country_code": "US",
@@ -7256,7 +7256,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-28T11:13:04Z"
+            "since": "2026-11-30T12:10:58Z"
         },
         "type": "Probe",
         "ipv4_ptr": "nwyynyx1",
@@ -7286,7 +7286,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-29T02:14:45Z"
+            "since": "2026-11-30T12:12:32Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1"
@@ -7315,7 +7315,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-26T05:21:20Z"
+            "since": "2026-11-30T12:14:40Z"
         },
         "type": "Probe",
         "ipv4_ptr": "tkyojpn1"
@@ -7344,7 +7344,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-26T05:59:08Z"
+            "since": "2026-11-30T12:12:39Z"
         },
         "type": "Probe",
         "ipv4_ptr": "stcmswe1",
@@ -7374,7 +7374,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-30T02:29:52Z"
+            "since": "2026-11-30T12:13:29Z"
         },
         "type": "Probe",
         "ipv4_ptr": "qrtomex1"
@@ -7410,8 +7410,8 @@
         "ipv6_ptr": "jtnaidn2"
     },
     {
-        "address_v4": "203.17.87.187",
-        "address_v6": "2401:e320:7fd:4401:da58:d7ff:fe03:11d4",
+        "address_v4": "203.17.87.241",
+        "address_v6": "2401:e320:7fd:4400:da58:d7ff:fe03:11d4",
         "asn_v4": 45700,
         "asn_v6": 45700,
         "country_code": "ID",
@@ -7433,7 +7433,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-30T06:31:37Z"
+            "since": "2026-11-30T12:11:09Z"
         },
         "type": "Probe",
         "ipv4_ptr": "jtnaidn2",
