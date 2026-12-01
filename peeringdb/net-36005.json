@@ -67,10 +67,10 @@
             "info_multicast": false,
             "info_ipv6": true,
             "info_never_via_route_servers": false,
-            "ix_count": 4,
+            "ix_count": 5,
             "fac_count": 3,
             "notes": "",
-            "netixlan_updated": "2026-10-29T13:44:15Z",
+            "netixlan_updated": "2026-11-30T11:50:51Z",
             "netfac_updated": "2026-10-29T13:44:44Z",
             "poc_updated": "2024-04-27T19:08:01Z",
             "policy_url": "http://www.spacex.com",
@@ -147,11 +147,11 @@
                     "is_rs_peer": true,
                     "bfd_support": false,
                     "operational": true,
-                    "net_side_id": null,
+                    "net_side_id": 5865,
                     "ix_side_id": null,
                     "meta": {},
                     "created": "2025-03-13T19:59:39Z",
-                    "updated": "2026-10-29T13:44:17Z",
+                    "updated": "2026-11-30T11:51:40Z",
                     "status": "ok"
                 },
                 {
@@ -193,6 +193,26 @@
                     "created": "2026-06-03T07:28:17Z",
                     "updated": "2026-10-29T13:44:17Z",
                     "status": "ok"
+                },
+                {
+                    "id": 115135,
+                    "ix_id": 4774,
+                    "name": "OMNIIX INDONESIA",
+                    "ixlan_id": 4774,
+                    "notes": "",
+                    "speed": 100000,
+                    "asn": 45700,
+                    "ipaddr4": "43.255.58.30",
+                    "ipaddr6": "2401:a320::3a",
+                    "is_rs_peer": true,
+                    "bfd_support": false,
+                    "operational": true,
+                    "net_side_id": 15033,
+                    "ix_side_id": null,
+                    "meta": {},
+                    "created": "2026-11-30T11:50:52Z",
+                    "updated": "2026-11-30T11:51:40Z",
+                    "status": "ok"
                 }
             ],
             "poc_set": [],
@@ -204,7 +224,7 @@
             "logo": null,
             "meta": {},
             "created": "2024-04-19T17:42:53Z",
-            "updated": "2026-10-29T13:44:16Z",
+            "updated": "2026-11-30T11:51:40Z",
             "status": "ok"
         }
     ],
