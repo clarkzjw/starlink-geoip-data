@@ -322,6 +322,35 @@
         "ipv4_ptr": "wrswpol1"
     },
     {
+        "address_v4": "98.97.59.17",
+        "address_v6": "fd02:11ea:37c3:9c1c:a2f3:c1ff:fec4:3997",
+        "asn_v4": 14593,
+        "asn_v6": null,
+        "country_code": "US",
+        "description": "West Hollywood, CA, AT&T Fiber",
+        "firmware_version": 5080,
+        "first_connected": 1389990611,
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                -118.3715,
+                34.1295
+            ]
+        },
+        "id": 12735,
+        "is_anchor": false,
+        "is_public": true,
+        "prefix_v4": "98.97.58.0/23",
+        "prefix_v6": null,
+        "status": {
+            "id": 1,
+            "name": "Connected",
+            "since": "2026-12-13T18:25:44Z"
+        },
+        "type": "Probe",
+        "ipv4_ptr": "lsancax1"
+    },
+    {
         "address_v4": "209.198.137.224",
         "address_v6": "2a0d:3341:cae0:7900:a2f3:c1ff:fec4:3ffa",
         "asn_v4": 14593,
@@ -765,7 +794,7 @@
         "ipv6_ptr": "mnlaphl1"
     },
     {
-        "address_v4": "74.244.129.169",
+        "address_v4": "74.244.129.95",
         "address_v6": null,
         "asn_v4": 14593,
         "asn_v6": null,
@@ -788,7 +817,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-13T11:22:22Z"
+            "since": "2026-12-13T16:54:14Z"
         },
         "type": "Probe",
         "ipv4_ptr": "jhngzaf1"
@@ -847,7 +876,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-11-30T12:43:15Z"
+            "since": "2026-12-13T12:55:45Z"
         },
         "type": "Probe",
         "ipv4_ptr": "acklnzl1",
@@ -1023,7 +1052,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-13T12:20:16Z"
+            "since": "2026-12-13T18:18:50Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mntlcan1"
@@ -1700,9 +1729,9 @@
         "ipv4_ptr": "mntlcan1"
     },
     {
-        "address_v4": "68.170.216.51",
+        "address_v4": "98.97.87.2",
         "address_v6": "2605:59c1:1403:137a:1:4cff:fe99:f220",
-        "asn_v4": 17306,
+        "asn_v4": 14593,
         "asn_v6": 14593,
         "country_code": "US",
         "description": "Probe from Rise broadband in Ladonia, Tx",
@@ -1718,7 +1747,7 @@
         "id": 50941,
         "is_anchor": false,
         "is_public": true,
-        "prefix_v4": "68.170.208.0/20",
+        "prefix_v4": "98.97.80.0/21",
         "prefix_v6": "2605:59c1:1400::/38",
         "status": {
             "id": 1,
@@ -1726,6 +1755,7 @@
             "since": "2026-11-30T12:42:59Z"
         },
         "type": "Probe",
+        "ipv4_ptr": "dllstxx1",
         "ipv6_ptr": "dllstxx1"
     },
     {
@@ -1840,7 +1870,7 @@
         "status": {
             "id": 2,
             "name": "Disconnected",
-            "since": "2026-12-13T12:17:57Z"
+            "since": "2026-12-13T18:17:31Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1",
@@ -2994,8 +3024,8 @@
         "ipv6_ptr": "sttlwax1"
     },
     {
-        "address_v4": "153.67.37.158",
-        "address_v6": "2803:9810:5ff7:3600:da58:d7ff:fe03:2e2",
+        "address_v4": "153.67.37.186",
+        "address_v6": "2803:9810:5f6c:d400:da58:d7ff:fe03:2e2",
         "asn_v4": 14593,
         "asn_v6": 14593,
         "country_code": "HN",
@@ -3015,9 +3045,9 @@
         "prefix_v4": "153.67.36.0/23",
         "prefix_v6": "2803:9810:5f00::/40",
         "status": {
-            "id": 2,
-            "name": "Disconnected",
-            "since": "2026-12-13T08:09:55Z"
+            "id": 1,
+            "name": "Connected",
+            "since": "2026-12-13T14:07:24Z"
         },
         "type": "Probe",
         "ipv4_ptr": "gtmygtm1",
@@ -3195,7 +3225,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-13T12:17:25Z"
+            "since": "2026-12-13T14:35:56Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mnlaphl1"
@@ -3733,7 +3763,7 @@
         "ipv6_ptr": "almykaz1"
     },
     {
-        "address_v4": "153.67.57.236",
+        "address_v4": "153.67.57.174",
         "address_v6": null,
         "asn_v4": 14593,
         "asn_v6": null,
@@ -3756,7 +3786,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-13T03:18:52Z"
+            "since": "2026-12-13T18:21:55Z"
         },
         "type": "Probe",
         "ipv4_ptr": "nrbiken1"
@@ -4899,7 +4929,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-12T02:49:32Z"
+            "since": "2026-12-13T13:20:03Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mlnnita1"
@@ -5788,35 +5818,6 @@
         "ipv6_ptr": "jhngzaf1"
     },
     {
-        "address_v4": "145.224.67.21",
-        "address_v6": null,
-        "asn_v4": 14593,
-        "asn_v6": null,
-        "country_code": "GB",
-        "description": "i3-de-r1p3",
-        "firmware_version": 5130,
-        "first_connected": 1725301252,
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                -1.1205,
-                53.3015
-            ]
-        },
-        "id": 1008849,
-        "is_anchor": false,
-        "is_public": true,
-        "prefix_v4": "145.224.64.0/21",
-        "prefix_v6": null,
-        "status": {
-            "id": 1,
-            "name": "Connected",
-            "since": "2026-12-12T03:07:41Z"
-        },
-        "type": "Probe",
-        "ipv4_ptr": "lndngbr1"
-    },
-    {
         "address_v4": "98.97.154.79",
         "address_v6": "2605:59c0:1a2:bd10::5ac",
         "asn_v4": 14593,
@@ -6076,7 +6077,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-12T17:09:17Z"
+            "since": "2026-12-13T16:21:17Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mdrdesp1"
@@ -7139,7 +7140,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-13T09:13:50Z"
+            "since": "2026-12-13T18:32:42Z"
         },
         "type": "Probe",
         "ipv4_ptr": "splobra1"
