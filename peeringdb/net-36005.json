@@ -67,10 +67,10 @@
             "info_multicast": false,
             "info_ipv6": true,
             "info_never_via_route_servers": false,
-            "ix_count": 5,
+            "ix_count": 6,
             "fac_count": 3,
             "notes": "",
-            "netixlan_updated": "2026-11-30T11:50:51Z",
+            "netixlan_updated": "2026-12-17T02:07:32Z",
             "netfac_updated": "2026-10-29T13:44:44Z",
             "poc_updated": "2024-04-27T19:08:01Z",
             "policy_url": "http://www.spacex.com",
@@ -132,6 +132,26 @@
                     "meta": {},
                     "created": "2024-04-19T02:41:00Z",
                     "updated": "2026-10-29T13:44:17Z",
+                    "status": "ok"
+                },
+                {
+                    "id": 91287,
+                    "ix_id": 210,
+                    "name": "IIX-Jakarta",
+                    "ixlan_id": 210,
+                    "notes": "",
+                    "speed": 200000,
+                    "asn": 45700,
+                    "ipaddr4": "123.108.10.186",
+                    "ipaddr6": "2001:7fa:2:5::2ca",
+                    "is_rs_peer": true,
+                    "bfd_support": false,
+                    "operational": true,
+                    "net_side_id": null,
+                    "ix_side_id": null,
+                    "meta": {},
+                    "created": "2024-04-27T19:08:53Z",
+                    "updated": "2026-12-17T02:07:33Z",
                     "status": "ok"
                 },
                 {
@@ -224,7 +244,7 @@
             "logo": null,
             "meta": {},
             "created": "2024-04-19T17:42:53Z",
-            "updated": "2026-11-30T11:51:40Z",
+            "updated": "2026-12-17T02:07:41Z",
             "status": "ok"
         }
     ],
