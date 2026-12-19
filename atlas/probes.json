@@ -229,7 +229,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-18T00:03:33Z"
+            "since": "2026-12-18T21:16:24Z"
         },
         "type": "Probe",
         "ipv4_ptr": ""
@@ -1053,7 +1053,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-18T18:20:25Z"
+            "since": "2026-12-19T00:24:38Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mntlcan1"
@@ -1373,7 +1373,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-18T03:08:40Z"
+            "since": "2026-12-19T00:03:23Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1"
@@ -1871,7 +1871,7 @@
         "status": {
             "id": 2,
             "name": "Disconnected",
-            "since": "2026-12-18T18:27:22Z"
+            "since": "2026-12-19T00:29:16Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1",
@@ -2256,6 +2256,35 @@
         "type": "Probe",
         "ipv4_ptr": "mdrdesp1",
         "ipv6_ptr": "mdrdesp1"
+    },
+    {
+        "address_v4": "98.97.1.242",
+        "address_v6": "fd9a:8993:fbce:464e:da58:d7ff:fe03:39c",
+        "asn_v4": 14593,
+        "asn_v6": null,
+        "country_code": "US",
+        "description": "",
+        "firmware_version": 5080,
+        "first_connected": 1670475499,
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                -104.9415,
+                40.1095
+            ]
+        },
+        "id": 60234,
+        "is_anchor": false,
+        "is_public": true,
+        "prefix_v4": "98.97.0.0/23",
+        "prefix_v6": null,
+        "status": {
+            "id": 1,
+            "name": "Connected",
+            "since": "2026-12-18T23:30:36Z"
+        },
+        "type": "Probe",
+        "ipv4_ptr": "dnvrcox1"
     },
     {
         "address_v4": "150.228.93.154",
@@ -2723,7 +2752,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-18T09:06:16Z"
+            "since": "2026-12-18T19:40:08Z"
         },
         "type": "Probe",
         "ipv4_ptr": "trnocan1"
@@ -3197,7 +3226,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-18T16:23:47Z"
+            "since": "2026-12-19T00:21:36Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mnlaphl1"
@@ -3290,35 +3319,6 @@
         "type": "Probe",
         "ipv4_ptr": "sttlwax1",
         "ipv6_ptr": "sttlwax1"
-    },
-    {
-        "address_v4": "9.195.17.245",
-        "address_v6": "2605:59ca:6575:9b00:da58:d7ff:fe03:99a",
-        "asn_v4": 19901,
-        "asn_v6": 14593,
-        "country_code": "US",
-        "description": "Seymour, WI Probe",
-        "firmware_version": 5080,
-        "first_connected": 1671158199,
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                -88.2525,
-                44.5405
-            ]
-        },
-        "id": 62417,
-        "is_anchor": false,
-        "is_public": true,
-        "prefix_v4": "9.195.16.0/22",
-        "prefix_v6": "2605:59ca:6500::/40",
-        "status": {
-            "id": 2,
-            "name": "Disconnected",
-            "since": "2026-12-18T15:15:05Z"
-        },
-        "type": "Probe",
-        "ipv6_ptr": "chcoilx1"
     },
     {
         "address_v4": "170.203.204.204",
@@ -3528,7 +3528,7 @@
         "ipv6_ptr": "sttlwax1"
     },
     {
-        "address_v4": "153.66.201.44",
+        "address_v4": "153.66.201.147",
         "address_v6": "2605:59ca:654d:bf08:da58:d7ff:fe03:7bb",
         "asn_v4": 14593,
         "asn_v6": 14593,
@@ -3587,7 +3587,7 @@
         "ipv4_ptr": "nwyynyx1"
     },
     {
-        "address_v4": "98.97.32.31",
+        "address_v4": "98.97.35.66",
         "address_v6": "2605:59c8:75c:d610:da58:d7ff:fe03:206",
         "asn_v4": 14593,
         "asn_v6": 14593,
@@ -3706,7 +3706,7 @@
         "ipv6_ptr": "almykaz1"
     },
     {
-        "address_v4": "153.67.57.230",
+        "address_v4": "153.67.57.92",
         "address_v6": null,
         "asn_v4": 14593,
         "asn_v6": null,
@@ -3729,7 +3729,7 @@
         "status": {
             "id": 2,
             "name": "Disconnected",
-            "since": "2026-12-18T18:09:28Z"
+            "since": "2026-12-18T22:46:10Z"
         },
         "type": "Probe",
         "ipv4_ptr": "nrbiken1"
@@ -6819,7 +6819,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-18T10:10:21Z"
+            "since": "2026-12-18T19:40:45Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mmmiflx1"
@@ -6878,7 +6878,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-18T14:57:34Z"
+            "since": "2026-12-18T20:32:40Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1",
@@ -7060,6 +7060,35 @@
         "ipv4_ptr": "ashnvax2"
     },
     {
+        "address_v4": "148.222.194.104",
+        "address_v6": null,
+        "asn_v4": 14593,
+        "asn_v6": null,
+        "country_code": "AR",
+        "description": "Sonda - Las Higueras - Cordoba - Argentina",
+        "firmware_version": 5130,
+        "first_connected": 1789663044,
+        "geometry": {
+            "type": "Point",
+            "coordinates": [
+                -64.2925,
+                -33.0805
+            ]
+        },
+        "id": 1017704,
+        "is_anchor": false,
+        "is_public": true,
+        "prefix_v4": "148.222.194.0/23",
+        "prefix_v6": null,
+        "status": {
+            "id": 2,
+            "name": "Disconnected",
+            "since": "2026-12-18T23:09:27Z"
+        },
+        "type": "Probe",
+        "ipv4_ptr": "bnssarg1"
+    },
+    {
         "address_v4": "143.105.199.38",
         "address_v6": "fd72:dd2a:2973:9114:fc66:cdff:feea:6bac",
         "asn_v4": 14593,
@@ -7112,7 +7141,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-16T07:48:36Z"
+            "since": "2026-12-19T00:11:25Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mntlcan1"
@@ -7383,7 +7412,7 @@
         "ipv6_ptr": "jtnaidn2"
     },
     {
-        "address_v4": "202.65.238.159",
+        "address_v4": "202.65.238.76",
         "address_v6": "2401:e320:7fd:4401:da58:d7ff:fe03:11d4",
         "asn_v4": 45700,
         "asn_v6": 45700,
