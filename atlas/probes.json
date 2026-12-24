@@ -118,7 +118,7 @@
         "ipv4_ptr": "lndngbr1"
     },
     {
-        "address_v4": "145.224.67.242",
+        "address_v4": "9.246.35.12",
         "address_v6": "2a0d:3344:28b:ce08:280:a3ff:fe91:3c0b",
         "asn_v4": 14593,
         "asn_v6": 14593,
@@ -136,7 +136,7 @@
         "id": 3916,
         "is_anchor": false,
         "is_public": true,
-        "prefix_v4": "145.224.64.0/21",
+        "prefix_v4": "9.246.34.0/23",
         "prefix_v6": "2a0d:3344:200::/40",
         "status": {
             "id": 1,
@@ -229,7 +229,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-20T02:30:48Z"
+            "since": "2026-12-24T02:38:58Z"
         },
         "type": "Probe",
         "ipv4_ptr": ""
@@ -520,9 +520,9 @@
         "prefix_v4": "148.227.67.0/24",
         "prefix_v6": "2803:9810:3200::/41",
         "status": {
-            "id": 1,
-            "name": "Connected",
-            "since": "2026-12-15T20:52:03Z"
+            "id": 2,
+            "name": "Disconnected",
+            "since": "2026-12-24T02:18:51Z"
         },
         "type": "Probe",
         "ipv4_ptr": "sntochl1",
@@ -707,9 +707,9 @@
     },
     {
         "address_v4": "98.97.41.148",
-        "address_v6": "2605:59ca:502e:3814:c24a:ff:fecc:716e",
+        "address_v6": null,
         "asn_v4": 14593,
-        "asn_v6": 14593,
+        "asn_v6": null,
         "country_code": "US",
         "description": "",
         "firmware_version": 0,
@@ -725,15 +725,14 @@
         "is_anchor": false,
         "is_public": true,
         "prefix_v4": "98.97.40.0/23",
-        "prefix_v6": "2605:59ca:5000::/40",
+        "prefix_v6": null,
         "status": {
             "id": 3,
             "name": "Abandoned",
             "since": "2023-09-20T14:52:01Z"
         },
         "type": "Probe",
-        "ipv4_ptr": "clgycan1",
-        "ipv6_ptr": "clgycan1"
+        "ipv4_ptr": "clgycan1"
     },
     {
         "address_v4": "145.224.74.250",
@@ -825,7 +824,7 @@
         "ipv6_ptr": "mnlaphl1"
     },
     {
-        "address_v4": "216.234.213.86",
+        "address_v4": "74.244.129.108",
         "address_v6": null,
         "asn_v4": 14593,
         "asn_v6": null,
@@ -843,12 +842,12 @@
         "id": 21336,
         "is_anchor": false,
         "is_public": true,
-        "prefix_v4": "216.234.213.0/24",
+        "prefix_v4": "74.244.129.0/24",
         "prefix_v6": null,
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-23T15:03:55Z"
+            "since": "2026-12-24T06:29:26Z"
         },
         "type": "Probe",
         "ipv4_ptr": "jhngzaf1"
@@ -1083,13 +1082,13 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-24T00:28:55Z"
+            "since": "2026-12-24T06:21:17Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mntlcan1"
     },
     {
-        "address_v4": "150.228.49.250",
+        "address_v4": "150.228.49.174",
         "address_v6": null,
         "asn_v4": 14593,
         "asn_v6": null,
@@ -1112,7 +1111,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-21T06:55:25Z"
+            "since": "2026-12-24T01:52:24Z"
         },
         "type": "Probe",
         "ipv4_ptr": "sfiabgr1"
@@ -1380,7 +1379,7 @@
         "ipv4_ptr": "lndngbr1"
     },
     {
-        "address_v4": "145.224.77.2",
+        "address_v4": "145.224.77.67",
         "address_v6": "fd07:4b4d:6790:4f2a:1ad6:c7ff:fe22:68fa",
         "asn_v4": 14593,
         "asn_v6": null,
@@ -1403,7 +1402,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-21T03:06:35Z"
+            "since": "2026-12-24T02:42:53Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1"
@@ -1614,7 +1613,7 @@
         "ipv4_ptr": ""
     },
     {
-        "address_v4": "145.224.95.170",
+        "address_v4": "150.228.15.239",
         "address_v6": null,
         "asn_v4": 14593,
         "asn_v6": null,
@@ -1632,12 +1631,12 @@
         "id": 35658,
         "is_anchor": false,
         "is_public": true,
-        "prefix_v4": "145.224.94.0/23",
+        "prefix_v4": "150.228.14.0/23",
         "prefix_v6": null,
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-23T03:33:12Z"
+            "since": "2026-12-24T03:22:29Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mlnnita1"
@@ -1848,7 +1847,7 @@
         "ipv4_ptr": ""
     },
     {
-        "address_v4": "9.246.35.173",
+        "address_v4": "150.228.39.32",
         "address_v6": null,
         "asn_v4": 14593,
         "asn_v6": null,
@@ -1866,18 +1865,18 @@
         "id": 51136,
         "is_anchor": false,
         "is_public": true,
-        "prefix_v4": "9.246.34.0/23",
+        "prefix_v4": "150.228.38.0/23",
         "prefix_v6": null,
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-23T20:01:23Z"
+            "since": "2026-12-24T06:03:41Z"
         },
         "type": "Probe",
         "ipv4_ptr": "lndngbr1"
     },
     {
-        "address_v4": "145.224.72.210",
+        "address_v4": "209.198.153.49",
         "address_v6": "2a0d:3344:1500:3dd1:1:62ff:fe0e:7435",
         "asn_v4": 14593,
         "asn_v6": 14593,
@@ -1895,12 +1894,12 @@
         "id": 51593,
         "is_anchor": false,
         "is_public": true,
-        "prefix_v4": "145.224.72.0/21",
+        "prefix_v4": "209.198.152.0/23",
         "prefix_v6": "2a0d:3344:1500::/40",
         "status": {
             "id": 2,
             "name": "Disconnected",
-            "since": "2026-12-24T00:27:24Z"
+            "since": "2026-12-24T06:26:51Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1",
@@ -2222,7 +2221,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-22T15:25:12Z"
+            "since": "2026-12-24T03:42:05Z"
         },
         "type": "Probe",
         "ipv4_ptr": "clgycan1"
@@ -2434,7 +2433,7 @@
         "ipv4_ptr": "mntlcan1"
     },
     {
-        "address_v4": "145.224.119.130",
+        "address_v4": "150.228.61.38",
         "address_v6": "2a0d:3344:6ca5:e100:da58:d7ff:fe03:3c",
         "asn_v4": 14593,
         "asn_v6": 14593,
@@ -2452,7 +2451,7 @@
         "id": 60549,
         "is_anchor": false,
         "is_public": true,
-        "prefix_v4": "145.224.119.0/24",
+        "prefix_v4": "150.228.61.0/24",
         "prefix_v6": "2a0d:3344:6c80::/41",
         "status": {
             "id": 1,
@@ -2464,7 +2463,7 @@
         "ipv6_ptr": "sfiabgr1"
     },
     {
-        "address_v4": "153.67.95.36",
+        "address_v4": "153.67.95.162",
         "address_v6": "2605:59ca:816a:1c08:da58:d7ff:fe03:501",
         "asn_v4": 14593,
         "asn_v6": 14593,
@@ -2668,35 +2667,6 @@
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1"
-    },
-    {
-        "address_v4": "145.224.95.112",
-        "address_v6": "2a0e:e701:102a:0:da58:d7ff:fe03:5b",
-        "asn_v4": 14593,
-        "asn_v6": 2027,
-        "country_code": "FR",
-        "description": "MW LFLU",
-        "firmware_version": 5080,
-        "first_connected": 1679758649,
-        "geometry": {
-            "type": "Point",
-            "coordinates": [
-                4.8915,
-                44.9415
-            ]
-        },
-        "id": 61299,
-        "is_anchor": false,
-        "is_public": true,
-        "prefix_v4": "145.224.94.0/23",
-        "prefix_v6": "2a0e:e700::/31",
-        "status": {
-            "id": 1,
-            "name": "Connected",
-            "since": "2026-12-22T10:13:47Z"
-        },
-        "type": "Probe",
-        "ipv4_ptr": "mlnnita1"
     },
     {
         "address_v4": "98.97.87.206",
@@ -3380,7 +3350,7 @@
         "ipv6_ptr": "sttlwax1"
     },
     {
-        "address_v4": "9.246.125.113",
+        "address_v4": "145.224.75.41",
         "address_v6": null,
         "asn_v4": 14593,
         "asn_v6": null,
@@ -3398,12 +3368,12 @@
         "id": 62514,
         "is_anchor": false,
         "is_public": true,
-        "prefix_v4": "9.246.124.0/23",
+        "prefix_v4": "145.224.72.0/21",
         "prefix_v6": null,
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-23T02:58:12Z"
+            "since": "2026-12-24T02:57:03Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1"
@@ -3498,7 +3468,7 @@
         "ipv6_ptr": "dnvrcox1"
     },
     {
-        "address_v4": "169.155.251.131",
+        "address_v4": "150.228.19.202",
         "address_v6": "2a01:e0a:838:37e0:da58:d7ff:fe03:194",
         "asn_v4": 14593,
         "asn_v6": 12322,
@@ -3516,7 +3486,7 @@
         "id": 62843,
         "is_anchor": false,
         "is_public": true,
-        "prefix_v4": "169.155.248.0/22",
+        "prefix_v4": "150.228.18.0/23",
         "prefix_v6": "2a01:e0a:838::/45",
         "status": {
             "id": 1,
@@ -3735,7 +3705,7 @@
         "ipv6_ptr": "almykaz1"
     },
     {
-        "address_v4": "153.67.57.53",
+        "address_v4": "153.67.57.173",
         "address_v6": null,
         "asn_v4": 14593,
         "asn_v6": null,
@@ -3753,12 +3723,12 @@
         "id": 64683,
         "is_anchor": false,
         "is_public": true,
-        "prefix_v4": "153.67.57.0/24",
+        "prefix_v4": "153.67.56.0/23",
         "prefix_v6": null,
         "status": {
             "id": 2,
             "name": "Disconnected",
-            "since": "2026-12-23T21:49:58Z"
+            "since": "2026-12-24T06:13:26Z"
         },
         "type": "Probe",
         "ipv4_ptr": "nrbiken1"
@@ -3824,7 +3794,7 @@
         "ipv6_ptr": ""
     },
     {
-        "address_v4": "145.224.83.76",
+        "address_v4": "9.246.125.93",
         "address_v6": "2a0d:3341:b37c:f110:da58:d7ff:fe03:11cf",
         "asn_v4": 14593,
         "asn_v6": 14593,
@@ -3842,7 +3812,7 @@
         "id": 65155,
         "is_anchor": false,
         "is_public": true,
-        "prefix_v4": "145.224.82.0/23",
+        "prefix_v4": "9.246.124.0/23",
         "prefix_v6": "2a0d:3341:b300::/40",
         "status": {
             "id": 1,
@@ -4000,7 +3970,7 @@
         "ipv4_ptr": "drwnaus1"
     },
     {
-        "address_v4": "145.224.72.142",
+        "address_v4": "145.224.74.254",
         "address_v6": null,
         "asn_v4": 14593,
         "asn_v6": null,
@@ -4023,7 +3993,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-23T02:40:16Z"
+            "since": "2026-12-24T03:00:17Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1"
@@ -4174,7 +4144,7 @@
         "ipv4_ptr": "sfiabgr1"
     },
     {
-        "address_v4": "145.224.72.160",
+        "address_v4": "145.224.72.120",
         "address_v6": null,
         "asn_v4": 14593,
         "asn_v6": null,
@@ -4197,7 +4167,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-23T02:55:58Z"
+            "since": "2026-12-24T01:44:52Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1"
@@ -4441,7 +4411,7 @@
         "ipv6_ptr": "nwyynyx1"
     },
     {
-        "address_v4": "209.198.140.80",
+        "address_v4": "209.198.140.85",
         "address_v6": null,
         "asn_v4": 14593,
         "asn_v6": null,
@@ -4464,7 +4434,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-21T02:43:10Z"
+            "since": "2026-12-24T02:53:24Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1"
@@ -4668,7 +4638,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-23T02:17:37Z"
+            "since": "2026-12-24T02:09:31Z"
         },
         "type": "Probe",
         "ipv6_ptr": "frntdeu1"
@@ -5171,7 +5141,7 @@
         "ipv6_ptr": "mdrdesp1"
     },
     {
-        "address_v4": "145.224.83.145",
+        "address_v4": "145.224.75.99",
         "address_v6": "2a0d:3344:53e4:5302:d8a8:c9ff:feac:5d79",
         "asn_v4": 14593,
         "asn_v6": 14593,
@@ -5189,12 +5159,12 @@
         "id": 1006857,
         "is_anchor": false,
         "is_public": true,
-        "prefix_v4": "145.224.82.0/23",
+        "prefix_v4": "145.224.72.0/21",
         "prefix_v6": "2a0d:3344:5000::/38",
         "status": {
             "id": 2,
             "name": "Disconnected",
-            "since": "2026-12-23T19:59:48Z"
+            "since": "2026-12-24T04:01:34Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1",
@@ -5549,7 +5519,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-17T09:32:45Z"
+            "since": "2026-12-24T01:02:42Z"
         },
         "type": "Probe",
         "ipv4_ptr": "chcoilx1"
@@ -5791,7 +5761,7 @@
         "ipv6_ptr": "ashnvax2"
     },
     {
-        "address_v4": "209.198.153.87",
+        "address_v4": "9.246.196.135",
         "address_v6": "2a0d:3344:53b9:6201:be24:11ff:fee5:76c4",
         "asn_v4": 14593,
         "asn_v6": 14593,
@@ -5809,7 +5779,7 @@
         "id": 1009091,
         "is_anchor": false,
         "is_public": true,
-        "prefix_v4": "209.198.152.0/23",
+        "prefix_v4": "9.246.196.0/23",
         "prefix_v6": "2a0d:3344:5000::/38",
         "status": {
             "id": 1,
@@ -5844,7 +5814,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-23T13:44:16Z"
+            "since": "2026-12-24T06:00:45Z"
         },
         "type": "Probe",
         "ipv4_ptr": "lndngbr1"
@@ -5880,7 +5850,7 @@
         "ipv6_ptr": "tkyojpn1"
     },
     {
-        "address_v4": "216.128.11.28",
+        "address_v4": "150.228.93.204",
         "address_v6": null,
         "asn_v4": 14593,
         "asn_v6": null,
@@ -5898,18 +5868,18 @@
         "id": 1009231,
         "is_anchor": false,
         "is_public": true,
-        "prefix_v4": "216.128.10.0/23",
+        "prefix_v4": "150.228.92.0/23",
         "prefix_v6": null,
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-22T11:07:22Z"
+            "since": "2026-12-24T02:29:54Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mlnnita1"
     },
     {
-        "address_v4": "216.128.1.187",
+        "address_v4": "216.128.1.219",
         "address_v6": null,
         "asn_v4": 14593,
         "asn_v6": null,
@@ -5932,7 +5902,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-23T00:59:50Z"
+            "since": "2026-12-24T02:49:28Z"
         },
         "type": "Probe",
         "ipv4_ptr": "wrswpol1"
@@ -5968,7 +5938,7 @@
         "ipv6_ptr": "sttlwax1"
     },
     {
-        "address_v4": "209.198.137.13",
+        "address_v4": "209.198.130.101",
         "address_v6": null,
         "asn_v4": 14593,
         "asn_v6": null,
@@ -5986,18 +5956,18 @@
         "id": 1009802,
         "is_anchor": false,
         "is_public": true,
-        "prefix_v4": "209.198.136.0/23",
+        "prefix_v4": "209.198.130.0/24",
         "prefix_v6": null,
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-23T07:05:35Z"
+            "since": "2026-12-24T02:30:02Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mlnnita1"
     },
     {
-        "address_v4": "150.228.19.232",
+        "address_v4": "150.228.19.52",
         "address_v6": null,
         "asn_v4": 14593,
         "asn_v6": null,
@@ -6020,7 +5990,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-21T03:44:44Z"
+            "since": "2026-12-24T02:17:26Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mdrdesp1"
@@ -6116,7 +6086,7 @@
         "ipv6_ptr": "mnlaphl1"
     },
     {
-        "address_v4": "150.228.113.126",
+        "address_v4": "150.228.113.241",
         "address_v6": "2a0d:3344:76bd:3608:5a72:b8dc:d752:a7bd",
         "asn_v4": 14593,
         "asn_v6": 14593,
@@ -6529,7 +6499,7 @@
         "ipv4_ptr": "bnssarg1"
     },
     {
-        "address_v4": "150.228.87.103",
+        "address_v4": "150.228.87.213",
         "address_v6": "2a0d:3341:ea29:6300:cd96:79a9:edf0:41d3",
         "asn_v4": 14593,
         "asn_v6": 14593,
@@ -6767,7 +6737,7 @@
         "ipv6_ptr": "frntdeu1"
     },
     {
-        "address_v4": "9.246.13.184",
+        "address_v4": "169.155.232.224",
         "address_v6": null,
         "asn_v4": 14593,
         "asn_v6": null,
@@ -6785,12 +6755,12 @@
         "id": 1015131,
         "is_anchor": false,
         "is_public": true,
-        "prefix_v4": "9.246.12.0/23",
+        "prefix_v4": "169.155.232.0/24",
         "prefix_v6": null,
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-23T02:20:31Z"
+            "since": "2026-12-24T02:26:50Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mlnnita1"
@@ -6884,7 +6854,7 @@
         "ipv6_ptr": "frtabra1"
     },
     {
-        "address_v4": "145.224.72.2",
+        "address_v4": "217.142.18.66",
         "address_v6": "2a0d:3341:b1f4:cd00:be24:11ff:fe8c:87c7",
         "asn_v4": 14593,
         "asn_v6": 14593,
@@ -6902,7 +6872,7 @@
         "id": 1016003,
         "is_anchor": false,
         "is_public": true,
-        "prefix_v4": "145.224.72.0/21",
+        "prefix_v4": "217.142.16.0/22",
         "prefix_v6": "2a0d:3341:b100::/40",
         "status": {
             "id": 1,
@@ -7170,7 +7140,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-23T17:47:47Z"
+            "since": "2026-12-24T04:35:19Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mntlcan1"
@@ -7235,7 +7205,7 @@
         "ipv6_ptr": "nwyynyx1"
     },
     {
-        "address_v4": "209.198.153.80",
+        "address_v4": "145.224.75.3",
         "address_v6": null,
         "asn_v4": 14593,
         "asn_v6": null,
@@ -7253,12 +7223,12 @@
         "id": 1018960,
         "is_anchor": false,
         "is_public": true,
-        "prefix_v4": "209.198.152.0/23",
+        "prefix_v4": "145.224.72.0/21",
         "prefix_v6": null,
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-23T02:29:04Z"
+            "since": "2026-12-24T02:32:32Z"
         },
         "type": "Probe",
         "ipv4_ptr": "frntdeu1"
@@ -7293,7 +7263,7 @@
         "ipv4_ptr": "tkyojpn1"
     },
     {
-        "address_v4": "162.43.193.72",
+        "address_v4": "162.43.193.128",
         "address_v6": "2a0d:3341:aab3:6710:215:17ff:fe36:8ed5",
         "asn_v4": 14593,
         "asn_v6": 14593,
