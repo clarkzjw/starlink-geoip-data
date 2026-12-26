@@ -707,7 +707,7 @@
         "ipv6_ptr": "sttlwax1"
     },
     {
-        "address_v4": "98.97.41.148",
+        "address_v4": "98.97.41.227",
         "address_v6": "2605:59ca:502e:3814:c24a:ff:fecc:716e",
         "asn_v4": 14593,
         "asn_v6": 14593,
@@ -1084,7 +1084,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-25T18:26:58Z"
+            "since": "2026-12-26T00:22:08Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mntlcan1"
@@ -1556,7 +1556,7 @@
         "ipv6_ptr": ""
     },
     {
-        "address_v4": "143.105.67.146",
+        "address_v4": "143.105.67.191",
         "address_v6": "2803:9810:5d4e:ce08:a62b:b0ff:fee0:9ae",
         "asn_v4": 14593,
         "asn_v6": 14593,
@@ -1579,7 +1579,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-25T05:12:26Z"
+            "since": "2026-12-25T22:30:52Z"
         },
         "type": "Probe",
         "ipv4_ptr": "gtmygtm1",
@@ -1761,9 +1761,9 @@
         "ipv4_ptr": "mntlcan1"
     },
     {
-        "address_v4": "98.97.86.175",
+        "address_v4": "68.170.216.51",
         "address_v6": "2605:59c1:1403:137a:1:4cff:fe99:f220",
-        "asn_v4": 14593,
+        "asn_v4": 17306,
         "asn_v6": 14593,
         "country_code": "US",
         "description": "Probe from Rise broadband in Ladonia, Tx",
@@ -1779,7 +1779,7 @@
         "id": 50941,
         "is_anchor": false,
         "is_public": true,
-        "prefix_v4": "98.97.80.0/21",
+        "prefix_v4": "68.170.208.0/20",
         "prefix_v6": "2605:59c1:1400::/38",
         "status": {
             "id": 1,
@@ -1787,7 +1787,6 @@
             "since": "2026-12-16T05:38:16Z"
         },
         "type": "Probe",
-        "ipv4_ptr": "dllstxx1",
         "ipv6_ptr": "dllstxx1"
     },
     {
@@ -1873,15 +1872,15 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-25T17:31:14Z"
+            "since": "2026-12-25T23:32:54Z"
         },
         "type": "Probe",
         "ipv4_ptr": "lndngbr1"
     },
     {
-        "address_v4": "100.71.71.49",
+        "address_v4": "209.198.153.49",
         "address_v6": "2a0d:3344:1500:3dd1:1:62ff:fe0e:7435",
-        "asn_v4": null,
+        "asn_v4": 14593,
         "asn_v6": 14593,
         "country_code": "DE",
         "description": "CS Starlink Germany",
@@ -1897,14 +1896,15 @@
         "id": 51593,
         "is_anchor": false,
         "is_public": true,
-        "prefix_v4": null,
+        "prefix_v4": "209.198.152.0/23",
         "prefix_v6": "2a0d:3344:1500::/40",
         "status": {
             "id": 2,
             "name": "Disconnected",
-            "since": "2026-12-25T18:14:48Z"
+            "since": "2026-12-26T00:27:30Z"
         },
         "type": "Probe",
+        "ipv4_ptr": "frntdeu1",
         "ipv6_ptr": "frntdeu1"
     },
     {
@@ -2789,10 +2789,10 @@
         "ipv6_ptr": "chcoilx1"
     },
     {
-        "address_v4": "153.66.169.3",
-        "address_v6": "2605:59ca:3cde:fb0c:da58:d7ff:fe03:bf3",
+        "address_v4": "153.66.169.74",
+        "address_v6": null,
         "asn_v4": 14593,
-        "asn_v6": 14593,
+        "asn_v6": null,
         "country_code": "US",
         "description": null,
         "firmware_version": 5080,
@@ -2808,15 +2808,14 @@
         "is_anchor": false,
         "is_public": true,
         "prefix_v4": "153.66.168.0/23",
-        "prefix_v6": "2605:59ca:3c00::/40",
+        "prefix_v6": null,
         "status": {
-            "id": 2,
-            "name": "Disconnected",
-            "since": "2026-12-25T03:20:09Z"
+            "id": 1,
+            "name": "Connected",
+            "since": "2026-12-25T21:40:19Z"
         },
         "type": "Probe",
-        "ipv4_ptr": "nwyynyx1",
-        "ipv6_ptr": "nwyynyx1"
+        "ipv4_ptr": "nwyynyx1"
     },
     {
         "address_v4": "150.228.61.153",
@@ -2872,7 +2871,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-25T06:08:22Z"
+            "since": "2026-12-25T22:36:38Z"
         },
         "type": "Probe",
         "ipv4_ptr": "snjecax1"
@@ -3197,7 +3196,7 @@
         "status": {
             "id": 1,
             "name": "Connected",
-            "since": "2026-12-24T20:25:55Z"
+            "since": "2026-12-25T20:40:08Z"
         },
         "type": "Probe",
         "ipv4_ptr": "mnlaphl1"
@@ -5409,7 +5408,7 @@
     },
     {
         "address_v4": "150.228.217.105",
-        "address_v6": "2406:2d40:a824:9110:3eec:efff:fec9:5178",
+        "address_v6": "2406:2d40:a809:2e10:ef97:83a5:1fa5:d47",
         "asn_v4": 14593,
         "asn_v6": 14593,
         "country_code": "KI",
@@ -6257,9 +6256,9 @@
         "prefix_v4": "74.244.158.0/23",
         "prefix_v6": "2605:59c0:5400::/40",
         "status": {
-            "id": 1,
-            "name": "Connected",
-            "since": "2026-12-23T11:07:15Z"
+            "id": 2,
+            "name": "Disconnected",
+            "since": "2026-12-26T00:32:36Z"
         },
         "type": "Probe",
         "ipv4_ptr": "clgycan1",
